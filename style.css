@@ -1,0 +1,141 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+nav{
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    color:#d4af37;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#d4af37;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#d4af37;
+}
+
+.hero h2{
+    margin:20px 0;
+}
+
+.hero p{
+    max-width:700px;
+    margin:20px auto;
+    line-height:1.8;
+}
+
+button{
+    background:#d4af37;
+    color:#111;
+    border:none;
+    padding:15px 35px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    margin-top:20px;
+}
+
+button:hover{
+    background:#b8860b;
+    color:white;
+}
+
+.services,
+.portfolio,
+.contact{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.about{
+    background:#1b1b1b;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.about p{
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.card{
+    display:inline-block;
+    width:300px;
+    margin:15px;
+    padding:25px;
+    background:#222;
+    border:1px solid #d4af37;
+    border-radius:12px;
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border-radius:8px;
+    border:none;
+}
+
+.contact textarea{
+    height:120px;
+}
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
